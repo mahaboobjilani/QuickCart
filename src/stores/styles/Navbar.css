@@ -1,0 +1,267 @@
+/* --- NAVBAR BASE --- */
+.navbar-section {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  background-color: #111;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* --- MAIN NAVBAR SECTION --- */
+.navSection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #000;
+  color: white;
+}
+
+/* --- LOGO + BRAND --- */
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ff9900;
+}
+
+.brand-text {
+  color: #ff9900;
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* --- NAVIGATION LINKS --- */
+.main-nav-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.main-nav-link {
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.main-nav-link:hover {
+  background-color: #ff9900;
+}
+
+/* --- SEARCH BAR --- */
+.search {
+  flex: 1;
+  max-width: 250px;
+  display: flex;
+  justify-content: center;
+  margin: 10px;
+}
+
+.search input {
+  width: 100%;
+  height: 36px;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: none;
+  font-size: 1rem;
+  background-color: #f2f2f2;
+  transition: box-shadow 0.3s ease;
+}
+
+.search input:focus {
+  outline: none;
+  box-shadow: 0 0 6px rgba(255, 153, 0, 0.6);
+}
+
+/* --- USER LOGIN & CART --- */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-login {
+  display: flex;
+  gap: 10px;
+}
+
+.signup-p, .signin-p {
+  color: white;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+}
+
+.signup-p:hover, .signin-p:hover {
+  background-color: #ff9900;
+}
+
+.cart {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #333;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  color: white;
+  text-decoration: none;
+}
+
+.cart:hover {
+  background-color: #ff9900;
+}
+
+.cart span {
+  background-color: #ff4500;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+/* --- RESPONSIVENESS --- */
+@media (max-width: 900px) {
+  .navSection {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .main-nav-links, .user-login, .nav-actions {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .search {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .main-nav-links {
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .nav-actions {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+  }
+}
+/* --- Hamburger Icon --- */
+.hamburger {
+  display: none;
+  top: 10px;
+  right: 10px;
+  font-size: 1.8rem;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* --- Drawer --- */
+.drawer {
+  position: fixed;
+  top: 80px;
+  right: 0;
+  width: 240px;
+  background-color: #222;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 1000;
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.drawer a,
+.drawer button {
+  color: white;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 1rem;
+  padding: 10px 0;
+  text-decoration: none;
+  cursor: pointer;
+  border-bottom: 1px solid #444;
+}
+
+.drawer a:hover,
+.drawer button:hover {
+  color: #ff9900;
+}
+
+/* --- Responsive Rules --- */
+@media (max-width: 768px) {
+  .main-nav-links {
+    display: none;
+  }
+
+  .nav-actions {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+/* --- Hamburger Icon --- */
+.hamburger {
+  display: none;
+  position: absolute; /* ⬅️ important */
+  top: 22px;           /* Adjust to vertically align */
+  right: 20px;         /* ⬅️ Top right corner */
+  font-size: 2rem;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1100; /* Above drawer */
+}
+
+/* --- Responsive Rules --- */
+@media (max-width: 768px) {
+  .main-nav-links {
+    display: none;
+  }
+
+  .nav-actions {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .navSection {
+    position: relative; /* Needed for hamburger absolute positioning */
+  }
+}
+.active-link {
+  background-color: #ff9900;
+  color: black;
+}

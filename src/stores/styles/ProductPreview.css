@@ -1,0 +1,57 @@
+/* src/stores/components/ProductPreview.css */
+
+.product-preview {
+    margin: 40px 0;
+    padding: 0 20px;
+  }
+  
+  .proTitle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .proTitle h2 {
+    font-size: 1.6rem;
+    color: #333;
+  }
+  
+  .view-all {
+    font-size: 0.95rem;
+    text-decoration: none;
+    color: #007BFF;
+    transition: color 0.3s;
+  }
+  
+  .view-all:hover {
+    color: #0056b3;
+  }
+  
+  .proSection {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: flex-start;
+  }
+  
+  .imgBox {
+    width: 160px;
+    height: 160px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+  }
+  
+  .imgBox:hover {
+    transform: translateY(-4px);
+  }
+  
+  .proImage {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  

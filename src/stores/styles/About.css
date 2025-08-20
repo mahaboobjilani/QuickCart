@@ -1,0 +1,130 @@
+.about {
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+  }
+  
+  /* Hero Section */
+  .about-hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(to right, #ff9900, #ff6600);
+    color: white;
+  }
+  
+  .about-hero-text {
+    flex: 1;
+    min-width: 280px;
+  }
+  
+  .about-hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+  }
+  
+  .about-hero-text p {
+    font-size: 1.2rem;
+  }
+  
+  .about-hero-img {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+  }
+  
+  .about-hero-img img {
+    max-width: 100%;
+    border-radius: 15px;
+  }
+  
+  /* General Section */
+  .about-section {
+    padding: 60px 10%;
+    text-align: center;
+  }
+  
+  .about-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .about-section p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.6;
+  }
+  
+  /* Values Grid */
+  .values-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+  }
+  
+  .value-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+    width: 250px;
+    text-align: center;
+  }
+  
+  .value-card img {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    margin-bottom: 15px;
+  }
+  
+  .value-card h4 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+  
+  /* CTA Section */
+  .about-cta {
+    background: #333;
+    color: white;
+    padding: 60px 10%;
+    text-align: center;
+  }
+  
+  .cta-btn {
+    background-color: #ff6600;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.3s ease;
+    display: inline-block;
+    margin-top: 20px;
+  }
+  
+  .cta-btn:hover {
+    background-color: #e65c00;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .about-hero {
+      flex-direction: column-reverse;
+      text-align: center;
+    }
+  
+    .values-grid {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .value-card {
+      width: 100%;
+      max-width: 300px;
+    }
+  }
+  

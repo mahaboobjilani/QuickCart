@@ -1,0 +1,136 @@
+.signup-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 95vh;
+    padding: 20px;
+  }
+  
+  .signup-container {
+    background: white;
+    max-width: 460px;
+    width: 100%;
+    padding: 35px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  h1 {
+    text-align: center;
+    color: #424747;
+    margin-bottom: 24px;
+    font-size: 2.2rem;
+  }
+  
+  form {
+    display: grid;
+    gap: 20px;
+  }
+  
+  label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+    color: #444;
+  }
+  
+  input, select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: #fffaf0;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  
+  input:focus, select:focus {
+    border-color: #e67300;
+    box-shadow: 0 0 8px rgba(230, 115, 0, 0.6);
+    outline: none;
+  }
+  
+  .error-msg {
+    color: red;
+    font-size: 0.85rem;
+    margin-top: 4px;
+  }
+  
+  button.signup-btn {
+    background-color: #ff9900;
+    color: white;
+    padding: 14px 30px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+    box-shadow: 0 6px 15px rgba(255, 153, 0, 0.5);
+    margin-top: 10px;
+  }
+  
+  button.signup-btn:hover {
+    background-color: #228b22;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(34, 139, 34, 0.6);
+  }
+  
+  .form-msg {
+    margin-top: 12px;
+    font-size: 1rem;
+    text-align: center;
+    font-weight: 600;
+  }
+  
+  .form-msg.success {
+    color: #28a745;
+  }
+  
+  .form-msg.error {
+    color: red;
+  }
+  
+  .alt-option {
+    margin-top: 20px;
+    font-size: 0.95rem;
+    color: #333;
+    text-align: center;
+  }
+  
+  .alt-option a {
+    color: #ff9900;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  
+  .alt-option a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive */
+  @media (max-width: 500px) {
+    .signup-container {
+      padding: 30px 20px;
+    }
+  }
+  
+  .checkbox-group {
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+  }
+  
+  .checkbox-group input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+  }
+  
+  .checkbox-group a {
+    color: #ff9900;
+    text-decoration: underline;
+  }
+  
